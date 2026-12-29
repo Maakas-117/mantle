@@ -10,58 +10,106 @@
 <meta property="og:description" content="Grade what you played, not what you unlocked. Free, no account.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://maakas-117.github.io/mantle/">
-<meta property="og:image" content="https://maakas-117.github.io/mantle/share.png">
+<meta property="og:image" content="https://maakas-117.github.io/mantle/share.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/plus-jakarta-sans-300-800-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
+<script>if(!matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("go")</script>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="mark" viewBox="20 20 68 68"><defs><linearGradient id="mg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#cfe3f2"/><stop offset="1" stop-color="#e4b04a"/></linearGradient></defs><rect x="20" y="20" width="68" height="68" rx="16" fill="#121722"/><path fill="url(#mg)" d="M32.8 66.4V31.5h8.8L54 48.9l12.4-17.4h8.8v34.9h-8.3V45.3l-9.7 13.3h-6.4l-9.7-13.3v21.1z"/><rect x="32.8" y="71.9" width="42.4" height="4.6" rx="2.3" fill="#e4b04a"/></symbol>
-  <!-- Invented games, drawn here. No real box art is used on this page. -->
-  <symbol id="g-salt" viewBox="0 0 150 200" preserveAspectRatio="xMidYMid slice"><rect width="150" height="200" fill="#f0a35e"/><circle cx="104" cy="62" r="30" fill="#ffe2a8"/><path d="M0 118q38-14 76 0t74 0v82H0z" fill="#2a6f7f"/><path d="M0 142q38-12 76 0t74 0v58H0z" fill="#17495a"/><path d="M34 128h52l-10 18H46z" fill="#3b1f1a"/><path d="M58 126V72l30 48z" fill="#fff4dd"/><path d="M54 126V84l-20 38z" fill="#f7d9a8"/></symbol>
-  <symbol id="g-lantern" viewBox="0 0 150 200" preserveAspectRatio="xMidYMid slice"><rect width="150" height="200" fill="#1b2350"/><path d="M0 200V96l34-34 26 30 32-52 58 66v94z" fill="#2b3a7a"/><path d="M0 200v-60l50-26 46 30 54-28v84z" fill="#121838"/><circle cx="75" cy="118" r="44" fill="#ffcf6b" opacity=".25"/><circle cx="75" cy="118" r="26" fill="#ffcf6b" opacity=".4"/><path d="M63 104h24l5 32H58z" fill="#fff0bd"/><path d="M60 98h30l-6-10H66zM56 136h38v8H56z" fill="#0b0f24"/></symbol>
-  <symbol id="g-choir" viewBox="0 0 150 200" preserveAspectRatio="xMidYMid slice"><rect width="150" height="200" fill="#8c1f2d"/><circle cx="75" cy="86" r="58" fill="#e4573d"/><path d="M42 200v-70l12-18V74q0-24 21-24t21 24v38l12 18v70z" fill="#1c0d14"/><path d="M60 80h30l-4 12H64z" fill="#ffd27a"/><path d="M75 118v82" stroke="#e4573d" stroke-width="3"/><path d="M120 200V60l8-14 8 14v140zM14 200V60l8-14 8 14v140z" fill="#3a0f1c"/></symbol>
-  <symbol id="g-kite" viewBox="0 0 150 200" preserveAspectRatio="xMidYMid slice"><rect width="150" height="200" fill="#7cc9e8"/><circle cx="36" cy="58" r="16" fill="#fff"/><circle cx="54" cy="54" r="20" fill="#fff"/><circle cx="74" cy="62" r="13" fill="#fff"/><path d="M0 152q50-34 150-8v56H0z" fill="#4d9e5b"/><path d="M0 172q70-26 150 0v28H0z" fill="#2f7544"/><path d="M104 60l22 28-26 32-20-32z" fill="#e8433f"/><path d="M104 60l-4 60-20-32z" fill="#ffb03b"/><path d="M100 120q-8 26-34 40" stroke="#1d3a2a" stroke-width="2" fill="none"/><circle cx="64" cy="156" r="5" fill="#1d3a2a"/><path d="M59 162h10l3 18H56z" fill="#1d3a2a"/></symbol>
-  <symbol id="g-orbit" viewBox="0 0 150 200" preserveAspectRatio="xMidYMid slice"><rect width="150" height="200" fill="#14101f"/><g fill="#fff"><circle cx="24" cy="30" r="1.6"/><circle cx="118" cy="22" r="1.4"/><circle cx="60" cy="50" r="1.2"/><circle cx="132" cy="84" r="1.6"/><circle cx="16" cy="104" r="1.3"/></g><circle cx="75" cy="118" r="42" fill="#3f9c8f"/><path d="M41 142a42 42 0 0 0 76-20q-34 26-76 20z" fill="#256a66"/><ellipse cx="75" cy="118" rx="68" ry="15" fill="none" stroke="#f0c9a0" stroke-width="6" transform="rotate(-18 75 118)"/><path d="M36 108a42 42 0 0 1 78-8L36 118z" fill="#3f9c8f"/></symbol>
 </svg>
 <canvas id="fx" aria-hidden="true"></canvas>
 
 <nav><div class="in">
   <a class="home" href="#top"><svg aria-hidden="true"><use href="#mark"/></svg>Mantle</a>
-  <a class="opt" href="#rate">Try rating</a>
   <a class="opt" href="#app">The app</a>
+  <a class="opt" href="#rate">Try it</a>
+  <a class="opt" href="screens.html">Every screen</a>
   <a class="opt" href="#new">What's new</a>
   <a class="get" href="#download">Download</a>
 </div></nav>
 
-<header class="hero" id="top">
-  <div class="say">
-    <h1>Grade what you played, not what you unlocked</h1>
-    <p>PlayStation keeps your trophies. Mantle keeps what you thought of the game, and shows you where the two disagree.</p>
-    <div class="go">
-      <a class="btn" data-dl href="https://github.com/Maakas-117/mantle/releases/latest/download/mantle.apk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg>Download for Android</a>
-      <span class="mute">Free<span id="heroInfo"></span>, Android 7 or newer</span>
-    </div>
+<section class="story" id="top" aria-label="What Mantle is">
+  <i class="stop" id="app" aria-hidden="true"></i>
+  <div class="pin">
+    <div class="glow" id="glow" aria-hidden="true"></div>
+    <div class="drift" id="drift" aria-hidden="true"></div>
+    <header class="hero">
+      <div class="say">
+        <h1>Grade what you played, not what you unlocked</h1>
+        <p>PlayStation keeps your trophies. Mantle keeps what you thought of the game, and shows you where the two disagree.</p>
+        <div class="go-row">
+          <a class="btn" data-dl href="https://github.com/Maakas-117/mantle/releases/latest/download/mantle.apk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg>Download for Android</a>
+          <span class="mute">Free<span id="heroInfo"></span>, Android 7 or newer</span>
+        </div>
+      </div>
+      <div class="shelf">
+        <p class="verdict" id="verdict" aria-live="polite">Pick a game off the shelf, or scroll to take them all with you.</p>
+        <div class="cases" id="cases"></div>
+        <div class="room">
+          <div class="beam"><div class="lights" aria-hidden="true"><svg viewBox="0 0 1000 46" preserveAspectRatio="xMidYMin slice" id="lights"></svg></div></div>
+          <div class="hearth"><span></span>
+            <button class="mouth" id="fire" aria-label="Stoke the fire"><canvas></canvas>
+              <svg viewBox="0 0 340 70" aria-hidden="true"><path d="M20 62 300 40l6 16L26 70z" fill="#2c140d"/><path d="m40 40 268 20-3 10L36 56z" fill="#4a2415"/><circle cx="37" cy="48" r="9" fill="#a5613a"/><circle cx="37" cy="48" r="4" fill="#6b3820"/><circle cx="303" cy="48" r="9" fill="#8a4c2c"/></svg>
+              <em>Poke the fire</em></button><span></span></div>
+        </div>
+      </div>
+    </header>
+    <div class="device" id="device" aria-hidden="true"><div class="glass" id="glass"></div></div>
+    <article class="chap" data-s="library">
+      <h2>Every game you have ever played</h2>
+      <p>Owned, borrowed, sold years ago or finished at a friend's house, on any console, PC or phone. Each one sits in the metal you rated it.</p>
+      <ul><li>Search and filter by platform, genre, mood or metal</li><li>Replays kept as separate playthroughs</li></ul>
+      <img src="shots/library.webp" alt="The Library screen, a grid of box art with a score on each game" width="618" height="1338" loading="lazy" decoding="async">
+    </article>
+    <article class="chap" data-s="game">
+      <h2>Two grades, side by side</h2>
+      <p>PlayStation's half fills itself in. Yours is a score, a line you would say to a friend, and whatever you want to remember.</p>
+      <ul><li>Hours, dates and trophies next to your verdict</li><li>Syncing never touches a word you wrote</li></ul>
+      <img src="shots/game.webp" alt="A game's own page, showing a rating of 9 beside 100 percent of trophies" width="618" height="1338" loading="lazy" decoding="async">
+    </article>
+    <article class="chap" data-s="duel">
+      <h2>Settle which one you really preferred</h2>
+      <p>Everybody has eleven games at 8.5. This or That shows you two at a time, and your real top ten comes out of the answers.</p>
+      <ul><li>Your scores stay exactly as you gave them</li><li><a href="#duel">Play a round further down this page</a></li></ul>
+      <img src="shots/duel.webp" alt="Two box covers asking which one you preferred, above a ranked list" width="618" height="1338" loading="lazy" decoding="async">
+    </article>
+    <article class="chap" data-s="luna">
+      <h2>Ask your library a question</h2>
+      <p>Luna answers from your own records and shows the reasons. It is not a chatbot, and it sends nothing to an AI service.</p>
+      <ul><li>“How many games did I finish in 2024?”</li><li>“When will I clear my backlog?”</li></ul>
+      <img src="shots/luna-answer.webp" alt="Luna suggesting the next game to play, with three reasons" width="618" height="1338" loading="lazy" decoding="async">
+    </article>
+    <article class="chap" data-s="you">
+      <h2>See what kind of player you are</h2>
+      <p>One spine for every game, as tall as its hours and cast in its metal. Below that, your grades, your genres and your habits.</p>
+      <ul><li>Worked out on your phone, from your records only</li><li><a href="screens.html">Look around every screen</a></li></ul>
+      <img src="shots/you.webp" alt="The You screen, with totals and a bar for every game played" width="618" height="1338" loading="lazy" decoding="async">
+    </article>
   </div>
-  <div class="shelf">
-    <p class="verdict" id="verdict" aria-live="polite">Pick a game off the shelf. These ones are invented.</p>
-    <div class="cases" id="cases"></div>
-    <div class="beam"><div class="lights" aria-hidden="true"><svg viewBox="0 0 1000 46" preserveAspectRatio="xMidYMin slice" id="lights"></svg></div></div>
-    <div class="hearth"><span></span>
-      <button class="mouth" id="fire" aria-label="Stoke the fire"><canvas></canvas>
-        <svg viewBox="0 0 340 70" aria-hidden="true"><path d="M20 62 300 40l6 16L26 70z" fill="#2c140d"/><path d="m40 40 268 20-3 10L36 56z" fill="#4a2415"/><circle cx="37" cy="48" r="9" fill="#a5613a"/><circle cx="37" cy="48" r="4" fill="#6b3820"/><circle cx="303" cy="48" r="9" fill="#8a4c2c"/></svg>
-        <em>Poke the fire</em></button><span></span></div>
-  </div>
-</header>
+</section>
 
 <main>
+<section class="gaps" id="gap-story" aria-label="Where the two grades disagree">
+  <article class="panel" style="--m:var(--bronze);--at:62% 40%"><img src="art/key-ac-odyssey.webp" alt="" loading="lazy" decoding="async">
+    <div><h2>Earned, not enjoyed</h2><p>Assassin's Creed Odyssey. Every trophy taken, and you would not send a friend to it.</p>
+    <dl><div><dt>Yours</dt><dd class="num" data-n="5.5">5.5</dd></div><div><dt>PlayStation's</dt><dd class="num" data-n="100" data-u="%">100%</dd></div></dl></div></article>
+  <article class="panel" style="--m:var(--platinum);--at:80% 40%"><img src="art/key-rdr2.webp" alt="" loading="lazy" decoding="async">
+    <div><h2>Loved, unfinished</h2><p>Red Dead Redemption 2. One of the best things you have played, and you never saw the end of it.</p>
+    <dl><div><dt>Yours</dt><dd class="num" data-n="9.5">9.5</dd></div><div><dt>PlayStation's</dt><dd class="num" data-n="31" data-u="%">31%</dd></div></dl></div></article>
+  <article class="panel" style="--m:var(--gold);--at:56% 40%"><img src="art/key-ghost.webp" alt="" loading="lazy" decoding="async">
+    <div><h2>Fair trade</h2><p>Ghost of Tsushima. High on both. These are rare, and Mantle keeps a list of yours.</p>
+    <dl><div><dt>Yours</dt><dd class="num" data-n="9">9.0</dd></div><div><dt>PlayStation's</dt><dd class="num" data-n="100" data-u="%">100%</dd></div></dl></div></article>
+</section>
+
 <section class="band" id="rate"><div class="in">
   <h2>Your score casts the card</h2>
-  <p class="mute" style="margin-top:14px">Every game carries two grades. One is synced from your trophies. The other is yours, and nothing automatic ever touches it.</p>
+  <p class="mute lead">Pick one you have played and drag the dial. Nothing automatic ever moves this number.</p>
   <div class="cast">
-    <div class="stage" id="stage"><div class="metal" id="metal"><div><svg aria-hidden="true"><use id="castArt" href="#g-choir"/></svg><div class="lab"><b id="castTitle"></b><span id="castTier"></span></div></div></div></div>
+    <div class="stage" id="stage"><div class="metal" id="metal"><div><img id="castArt" src="art/ghost.webp" alt=""><div class="lab"><b id="castTitle"></b><span id="castTier"></span></div></div></div></div>
     <div>
       <div class="picks" id="picks" role="group" aria-label="Choose a game to rate"></div>
       <dl class="two">
@@ -75,16 +123,21 @@
   </div>
 </div></section>
 
-<section class="band" id="app"><div class="in">
-  <h2>Everything you have played, in one place</h2>
-  <div class="show">
-    <div>
-      <div class="tabs" id="tabs" role="tablist" aria-label="Screens"></div>
-      <div id="panel" role="tabpanel"></div>
-    </div>
-    <div class="phone"><div id="shots"></div></div>
-  </div>
-  <p class="mute" style="font-size:15px;margin-top:28px">Real screens from the app, showing a sample library with cover art left out.</p>
+<section class="band" id="duel"><div class="in">
+  <h2>Which did you prefer?</h2>
+  <p class="lead" id="duelSay" aria-live="polite">Eight quick picks and you have a ranking you can argue about.</p>
+  <div class="ring"><div class="pair" id="pair"></div><ol class="table" id="table" aria-label="Your ranking so far"></ol></div>
+</div></section>
+
+<section class="line" id="history" aria-label="A gaming history">
+  <div class="pin"><div class="track" id="track">
+    <div class="intro"><h2>Everything you finished, in order</h2><p>Mantle lays your years out end to end. If all you remember is “sometime in 2008”, that is what it keeps.</p></div>
+  </div></div>
+</section>
+
+<section class="fan" id="year" aria-label="Year in Gaming"><div class="pin">
+  <div class="in"><h2>Then it tells you the story of your year</h2><p class="lead">Your hours, your top five and the kind of player you were, as cards you tap through and one you can share.</p></div>
+  <div class="hand" id="hand"></div>
 </div></section>
 
 <section class="band" id="backlog"><div class="in">
@@ -104,6 +157,8 @@
 
 <section class="band"><div class="in">
   <h2>And there is a lot more behind it</h2>
+  <p class="mute lead">Real screens, holding a sample library. <a href="screens.html">Scroll through every one of them</a>.</p>
+  <div class="peeks" id="peeks"></div>
   <div class="grid" id="more"></div>
 </div></section>
 
@@ -138,7 +193,7 @@
     <details><summary>Do I need a PlayStation?</summary><p class="mute">No. You can add games from any console, PC or phone by hand. PlayStation is the one it can sync hours and trophies from.</p></details>
     <details><summary>Does it work offline?</summary><p class="mute">Yes. Your ratings, notes, history and stats are on the phone. Discover, prices, new cover art, PlayStation sync and updates need a connection.</p></details>
     <details><summary>How do I check the file is genuine?</summary><p class="mute">Compare its SHA-256 with this. The app does the same check on every update before installing it.</p><p><code id="sha">Listed with each release on GitHub.</code></p></details>
-    <details><summary>What changed in earlier versions?</summary><div id="history"><p><a href="https://github.com/Maakas-117/mantle/releases">See every published version on GitHub</a></p></div></details>
+    <details><summary>What changed in earlier versions?</summary><div id="versions"><p><a href="https://github.com/Maakas-117/mantle/releases">See every published version on GitHub</a></p></div></details>
   </div>
 </div></section>
 </main>
@@ -147,6 +202,7 @@
   <button id="secret" aria-label="Mantle mark"><svg aria-hidden="true"><use href="#mark"/></svg></button>
   <p>Mantle is made by WolfLabs, a Wolf Nexus studio.</p>
   <p class="mute">Mantle is an independent project. It is not affiliated with, or endorsed by, Sony Interactive Entertainment, Microsoft, Nintendo or any game publisher. PlayStation and trophy names belong to their owners. PlayStation sync uses unofficial access and could stop working. Game details come from Wikidata, Wikipedia and RAWG.</p>
+  <p class="mute">Box art and key art on this page belong to the publishers of each game and are shown to identify it. The library, scores and comments shown are samples.</p>
   <p class="mute">The app hides a few things for people who tap where they should not. So does this page.</p>
 </div></footer>
 <div id="toast" role="status"></div>
