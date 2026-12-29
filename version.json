@@ -1,8 +1,23 @@
 {
-    "version":  "1.0.0-rc.187",
-    "build":  290,
-    "tag":  "v1.0.0-rc.187-290",
+    "version":  "1.0.0-rc.188",
+    "build":  291,
+    "tag":  "v1.0.0-rc.188-291",
     "releases":  [
+                     {
+                         "version":  "1.0.0-rc.188",
+                         "name":  "Every Rocket Is A Game",
+                         "date":  "2026-12-29",
+                         "items":  [
+                                       "New year is a season of its own, from the 31st to the 2nd",
+                                       "A countdown on Home, and a fuse that burns the snow off the bar",
+                                       "Fireworks when the year turns, one for each game you finished",
+                                       "Sparklers on the bar until the 2nd of January",
+                                       "Your year wrapped: a story you tap through, ending on a card to share",
+                                       "Year in Gaming says what kind of year it was, and what it noticed",
+                                       "Your gaming buddy: the friend whose year looked most like yours",
+                                       "Settings and About lead to the website, and copy its link"
+                                   ]
+                     },
                      {
                          "version":  "1.0.0-rc.187",
                          "name":  "Somewhere To Get It",
@@ -295,29 +310,18 @@
                                        "Three Luna tricks that had to remember something",
                                        "Seventeen more hidden things, these ones not from the plan"
                                    ]
-                     },
-                     {
-                         "version":  "1.0.0-rc.158",
-                         "name":  "Entirely Invented",
-                         "date":  "2026-12-02",
-                         "items":  [
-                                       "Twelve of the Luna tricks that were only ever written down",
-                                       "A generator is the one thing in this app allowed to invent",
-                                       "Reversing a message without breaking it",
-                                       "And scrambling one without lying about it"
-                                   ]
                      }
                  ],
     "files":  {
                   "arm64-v8a":  {
                                     "name":  "mantle.apk",
-                                    "size":  24739199,
-                                    "sha256":  "11c956623a5a7832a92ba72f6dc3bf707837b9f4c89ae320e52b17c65fcde3df"
+                                    "size":  25067179,
+                                    "sha256":  "3647870334414af4db37faf3147bd2438a0ba4c839b2e1a84fe5866c1854fa65"
                                 },
                   "armeabi-v7a":  {
                                       "name":  "mantle-older-phones.apk",
-                                      "size":  22774289,
-                                      "sha256":  "45ae6d99040836ba46dfc7c5fad03529d4816a8d382fbd1857c5784b1e549c79"
+                                      "size":  23053117,
+                                      "sha256":  "300da7be31d85cae7d36d5efa6b1b5af16b8cb238d6a887b6be579212f989cd3"
                                   }
               }
 }
