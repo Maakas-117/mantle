@@ -1,0 +1,323 @@
+{
+    "version":  "1.0.0-rc.187",
+    "build":  290,
+    "tag":  "v1.0.0-rc.187-290",
+    "releases":  [
+                     {
+                         "version":  "1.0.0-rc.187",
+                         "name":  "Somewhere To Get It",
+                         "date":  "2026-12-29",
+                         "items":  [
+                                       "MANTLE has a page of its own, and anybody can download it there",
+                                       "The app says when a newer version is out, and what changed in it",
+                                       "It downloads the update, checks it, and hands it to Android to install"
+                                   ]
+                     },
+                     {
+                         "version":  "1.0.0-rc.186",
+                         "name":  "Say You Do Not Know",
+                         "date":  "2026-12-20",
+                         "items":  [
+                                       "A sync that could not date a change threw the change away",
+                                       "An undated event now closes the pause it lifts, as it always could"
+                                   ]
+                     },
+                     {
+                         "version":  "1.0.0-rc.185",
+                         "name":  "Sixty-Nine Days It Never Had",
+                         "date":  "2026-12-20",
+                         "items":  [
+                                       "A pause stamp two months stale, and the duration it invented",
+                                       "Pausing a run left the game saying it was still being played",
+                                       "A resume was filed against no run while its pause sat against one"
+                                   ]
+                     },
+                     {
+                         "version":  "1.0.0-rc.184",
+                         "name":  "Nobody Pressed Anything",
+                         "date":  "2026-12-20",
+                         "items":  [
+                                       "The sync filed its own resumes as something you had done"
+                                   ]
+                     },
+                     {
+                         "version":  "1.0.0-rc.183",
+                         "name":  "Every Flake At Once",
+                         "date":  "2026-12-20",
+                         "items":  [
+                                       "The falling snow jumped once a cycle, all of it, in the same frame",
+                                       "The app stopped filing its own resumes as something you did"
+                                   ]
+                     },
+                     {
+                         "version":  "1.0.0-rc.182",
+                         "name":  "The Fourteenth And The Fifteenth",
+                         "date":  "2026-12-20",
+                         "items":  [
+                                       "A game you were playing was resumed again every single day",
+                                       "Knowing a game is running now counts as having played it today",
+                                       "An automatic resume no longer reads as something you did"
+                                   ]
+                     },
+                     {
+                         "version":  "1.0.0-rc.181",
+                         "name":  "Snow On The Ledge",
+                         "date":  "2026-12-20",
+                         "items":  [
+                                       "The snow on the bar was a white stripe, and now it is snow",
+                                       "Eleven keepsakes that only exist between the 20th and the 1st",
+                                       "Festive greetings, a sleeps countdown, and two shelves renamed"
+                                   ]
+                     },
+                     {
+                         "version":  "1.0.0-rc.180",
+                         "name":  "Nothing Opens It",
+                         "date":  "2026-12-20",
+                         "items":  [
+                                       "A screen that existed and could not be reached, and a test for the rest",
+                                       "The whole suite broke on the twentieth of December",
+                                       "Picked for you stops leading with cards that have no picture"
+                                   ]
+                     },
+                     {
+                         "version":  "1.0.0-rc.179",
+                         "name":  "Which Ones, Without Being Asked",
+                         "date":  "2026-12-19",
+                         "items":  [
+                                       "A sync asks which trophies, not only how many",
+                                       "Re-reading a trophy list stopped undoing its own caching",
+                                       "A check every 15 minutes while a game is running on your console"
+                                   ]
+                     },
+                     {
+                         "version":  "1.0.0-rc.178",
+                         "name":  "A Question Leaves By Working",
+                         "date":  "2026-12-04",
+                         "items":  [
+                                       "The unanswered log is a test corpus now",
+                                       "Two sections, because loosening is as dangerous as missing",
+                                       "It found a fault in its own corpus immediately"
+                                   ]
+                     },
+                     {
+                         "version":  "1.0.0-rc.177",
+                         "name":  "It Knows Its Own App Now",
+                         "date":  "2026-12-04",
+                         "items":  [
+                                       "What consoles do I have, answered at last",
+                                       "The consoles you own and the platforms you played stay apart",
+                                       "Twelve screens Luna could not be asked about"
+                                   ]
+                     },
+                     {
+                         "version":  "1.0.0-rc.176",
+                         "name":  "Did You Mean",
+                         "date":  "2026-12-04",
+                         "items":  [
+                                       "A miss offers the nearest wording that works",
+                                       "GTA finds Grand Theft Auto, from initials it derives",
+                                       "Several matches ask which; they never pick"
+                                   ]
+                     },
+                     {
+                         "version":  "1.0.0-rc.175",
+                         "name":  "Words We Put In Your Mouth",
+                         "date":  "2026-12-04",
+                         "items":  [
+                                       "A test: any phrasing MANTLE prints, MANTLE must understand",
+                                       "It found two prompts Luna offered and could not read",
+                                       "Small talk stops being an exact map lookup"
+                                   ]
+                     },
+                     {
+                         "version":  "1.0.0-rc.174",
+                         "name":  "Three Things That Did Nothing",
+                         "date":  "2026-12-04",
+                         "items":  [
+                                       "Genre mode changed the setting and not the page",
+                                       "A deal tile opens the game; a long press opens the shop",
+                                       "Screenshots were in a cache written before they existed"
+                                   ]
+                     },
+                     {
+                         "version":  "1.0.0-rc.173",
+                         "name":  "Nothing Would Have Played",
+                         "date":  "2026-12-04",
+                         "items":  [
+                                       "The resource shrinker had stripped all four sound clips",
+                                       "And obfuscated names made the lookup fail anyway",
+                                       "Resolved at compile time, verified by opening the APK"
+                                   ]
+                     },
+                     {
+                         "version":  "1.0.0-rc.172",
+                         "name":  "Four Noises Of Our Own",
+                         "date":  "2026-12-04",
+                         "items":  [
+                                       "Four sounds, synthesised rather than sampled",
+                                       "Silence is the default, and nothing is a real choice",
+                                       "They mix with your music instead of pausing it"
+                                   ]
+                     },
+                     {
+                         "version":  "1.0.0-rc.171",
+                         "name":  "Four Figures And Four Chapters",
+                         "date":  "2026-12-04",
+                         "items":  [
+                                       "The You page opens on four figures rather than on a scroll",
+                                       "Nineteen panels grouped into four named chapters",
+                                       "Nothing collapsed — a hidden stat is a stat nobody reads"
+                                   ]
+                     },
+                     {
+                         "version":  "1.0.0-rc.170",
+                         "name":  "For You, Or By Genre",
+                         "date":  "2026-12-04",
+                         "items":  [
+                                       "Discover can lay itself out one shelf per genre",
+                                       "A game in two genres belongs on both shelves",
+                                       "One shelf id for every genre, since the catalogue is yours"
+                                   ]
+                     },
+                     {
+                         "version":  "1.0.0-rc.169",
+                         "name":  "Small Studios, Big Cuts",
+                         "date":  "2026-12-04",
+                         "items":  [
+                                       "An indie shelf of its own, from the provider’s own category",
+                                       "Deals as a grid of tiles rather than a list",
+                                       "A smaller deals card, with a background drawn in code"
+                                   ]
+                     },
+                     {
+                         "version":  "1.0.0-rc.168",
+                         "name":  "Something To Look At",
+                         "date":  "2026-12-04",
+                         "items":  [
+                                       "Screenshots on a Discover game, at no extra request",
+                                       "Worth having again moved to the bottom",
+                                       "The cache was dropping the age rating and the tags"
+                                   ]
+                     },
+                     {
+                         "version":  "1.0.0-rc.167",
+                         "name":  "One Request, Two Hundred Games",
+                         "date":  "2026-12-04",
+                         "items":  [
+                                       "A deals board on Discover, 30% off or more",
+                                       "One request for two hundred games, not six hundred lookups",
+                                       "It says which shops it read, and what each press cost"
+                                   ]
+                     },
+                     {
+                         "version":  "1.0.0-rc.166",
+                         "name":  "What The Provider Said",
+                         "date":  "2026-12-04",
+                         "items":  [
+                                       "A flagged cover is covered, and says why",
+                                       "An unrated game is not a safe game",
+                                       "A strong signal is not a weak one",
+                                       "One source of truth for the rating and the tags"
+                                   ]
+                     },
+                     {
+                         "version":  "1.0.0-rc.165",
+                         "name":  "Worth Having Again",
+                         "date":  "2026-12-03",
+                         "items":  [
+                                       "A game you traded in is not a game you own",
+                                       "And a shelf for them, ranked by your own ratings",
+                                       "The hidden notice stayed on screen, and Undo had no colour"
+                                   ]
+                     },
+                     {
+                         "version":  "1.0.0-rc.164",
+                         "name":  "Who Made It",
+                         "date":  "2026-12-02",
+                         "items":  [
+                                       "A bundled catalogue of 3,236 games, and no key for any of it",
+                                       "Ask Luna who made something, and whether you have it",
+                                       "Your records outrank the catalogue",
+                                       "A blank stays a blank, and a year stays a year"
+                                   ]
+                     },
+                     {
+                         "version":  "1.0.0-rc.163",
+                         "name":  "And Then What Happened",
+                         "date":  "2026-12-02",
+                         "items":  [
+                                       "Recording an old game left it playing",
+                                       "An ending nobody remembers writes no event",
+                                       "Played, and then? — one screen for every unrecorded outcome"
+                                   ]
+                     },
+                     {
+                         "version":  "1.0.0-rc.162",
+                         "name":  "Three More Days In The Year",
+                         "date":  "2026-12-02",
+                         "items":  [
+                                       "Halloween week: two colours and two words",
+                                       "Your birthday, and no idea how old you are",
+                                       "A year of MANTLE, or a year of records, which is a different claim",
+                                       "And the switch now says which seasons there are"
+                                   ]
+                     },
+                     {
+                         "version":  "1.0.0-rc.161",
+                         "name":  "Both Sides, Every Time",
+                         "date":  "2026-12-02",
+                         "items":  [
+                                       "A trophy you had was being reported as one neither of you had",
+                                       "And the answer is no longer the quietest thing on the row",
+                                       "The sort reads the same value"
+                                   ]
+                     },
+                     {
+                         "version":  "1.0.0-rc.160",
+                         "name":  "Five Things That Run",
+                         "date":  "2026-12-02",
+                         "items":  [
+                                       "The last five Luna toys, each with a panel",
+                                       "The three rules all five keep",
+                                       "The quiz says how it knows",
+                                       "A capsule that cannot be mistaken for having done something",
+                                       "And a credits roll that rolls exactly once"
+                                   ]
+                     },
+                     {
+                         "version":  "1.0.0-rc.159",
+                         "name":  "Something Moving In The Dark",
+                         "date":  "2026-12-02",
+                         "items":  [
+                                       "The background was the thing making true black bright",
+                                       "And black is now the default",
+                                       "A trophy is the subject of its own card",
+                                       "Three Luna tricks that had to remember something",
+                                       "Seventeen more hidden things, these ones not from the plan"
+                                   ]
+                     },
+                     {
+                         "version":  "1.0.0-rc.158",
+                         "name":  "Entirely Invented",
+                         "date":  "2026-12-02",
+                         "items":  [
+                                       "Twelve of the Luna tricks that were only ever written down",
+                                       "A generator is the one thing in this app allowed to invent",
+                                       "Reversing a message without breaking it",
+                                       "And scrambling one without lying about it"
+                                   ]
+                     }
+                 ],
+    "files":  {
+                  "arm64-v8a":  {
+                                    "name":  "mantle.apk",
+                                    "size":  24739199,
+                                    "sha256":  "11c956623a5a7832a92ba72f6dc3bf707837b9f4c89ae320e52b17c65fcde3df"
+                                },
+                  "armeabi-v7a":  {
+                                      "name":  "mantle-older-phones.apk",
+                                      "size":  22774289,
+                                      "sha256":  "45ae6d99040836ba46dfc7c5fad03529d4816a8d382fbd1857c5784b1e549c79"
+                                  }
+              }
+}
