@@ -1,8 +1,40 @@
 {
-    "version":  "1.0.0-rc.188",
-    "build":  291,
-    "tag":  "v1.0.0-rc.188-291",
+    "version":  "1.0.0-rc.191",
+    "build":  294,
+    "tag":  "v1.0.0-rc.191-294",
     "releases":  [
+                     {
+                         "version":  "1.0.0-rc.191",
+                         "name":  "An Empty Shelf",
+                         "date":  "2026-12-30",
+                         "items":  [
+                                       "Signing in to PlayStation no longer gets lost and asks you again",
+                                       "Steps for connecting PlayStation, and a way to do it in your browser",
+                                       "The PlayStation sign-in countdown now counts down properly",
+                                       "Erase everything and start brand new, with a backup offered first"
+                                   ]
+                     },
+                     {
+                         "version":  "1.0.0-rc.190",
+                         "name":  "One Tap Past The Credits",
+                         "date":  "2026-12-30",
+                         "items":  [
+                                       "Finished the story but still playing? One tap on the run says both"
+                                   ]
+                     },
+                     {
+                         "version":  "1.0.0-rc.189",
+                         "name":  "Show Me Around",
+                         "date":  "2026-12-30",
+                         "items":  [
+                                       "Rating is smoother, and keeps the number you stopped on",
+                                       "Tap the number to type a rating, or use − and + to move it a little",
+                                       "Scrolling past the rating dial no longer changes the rating",
+                                       "Tips that point out what is what on each screen, if you want them",
+                                       "A list on Home of what is worth setting up, and why",
+                                       "Hide a game from your library and your stats: hold it, then Hide"
+                                   ]
+                     },
                      {
                          "version":  "1.0.0-rc.188",
                          "name":  "Every Rocket Is A Game",
@@ -276,52 +308,18 @@
                                        "A year of MANTLE, or a year of records, which is a different claim",
                                        "And the switch now says which seasons there are"
                                    ]
-                     },
-                     {
-                         "version":  "1.0.0-rc.161",
-                         "name":  "Both Sides, Every Time",
-                         "date":  "2026-12-02",
-                         "items":  [
-                                       "A trophy you had was being reported as one neither of you had",
-                                       "And the answer is no longer the quietest thing on the row",
-                                       "The sort reads the same value"
-                                   ]
-                     },
-                     {
-                         "version":  "1.0.0-rc.160",
-                         "name":  "Five Things That Run",
-                         "date":  "2026-12-02",
-                         "items":  [
-                                       "The last five Luna toys, each with a panel",
-                                       "The three rules all five keep",
-                                       "The quiz says how it knows",
-                                       "A capsule that cannot be mistaken for having done something",
-                                       "And a credits roll that rolls exactly once"
-                                   ]
-                     },
-                     {
-                         "version":  "1.0.0-rc.159",
-                         "name":  "Something Moving In The Dark",
-                         "date":  "2026-12-02",
-                         "items":  [
-                                       "The background was the thing making true black bright",
-                                       "And black is now the default",
-                                       "A trophy is the subject of its own card",
-                                       "Three Luna tricks that had to remember something",
-                                       "Seventeen more hidden things, these ones not from the plan"
-                                   ]
                      }
                  ],
     "files":  {
                   "arm64-v8a":  {
                                     "name":  "mantle.apk",
-                                    "size":  25067179,
-                                    "sha256":  "3647870334414af4db37faf3147bd2438a0ba4c839b2e1a84fe5866c1854fa65"
+                                    "size":  25133267,
+                                    "sha256":  "c7da99a0d681589a07799a8a102c986d9b0e58c89404f105a48e8ad341b1b739"
                                 },
                   "armeabi-v7a":  {
                                       "name":  "mantle-older-phones.apk",
-                                      "size":  23053117,
-                                      "sha256":  "300da7be31d85cae7d36d5efa6b1b5af16b8cb238d6a887b6be579212f989cd3"
+                                      "size":  23168357,
+                                      "sha256":  "8c59424fa6dda1b4e38935254032cd0af23d85a9f97fb5044d35a4c7c9f8fa05"
                                   }
               }
 }
